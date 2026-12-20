@@ -1,1 +1,1 @@
-{"generatedAt":"2026-12-19T09:55:23.552Z","tennis":{"matches":[],"error":"api-tennis get_fixtures : \"1\"","calls":1},"football":{"matches":[],"error":"API-Football : {\"access\":\"Your account is suspended, check on https://dashboard.api-football.com.\"}","calls":1}}
+{"generatedAt":"2026-12-20T09:58:53.753Z","tennis":{"matches":[],"error":"api-tennis get_fixtures : \"1\"","calls":1},"football":{"matches":[],"error":"API-Football : {\"access\":\"Your account is suspended, check on https://dashboard.api-football.com.\"}","calls":1}}
